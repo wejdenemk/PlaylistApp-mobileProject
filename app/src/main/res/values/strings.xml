@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">My Playlist</string>
+    <string name="albums_empty_message">No albums yet</string>
+    <string name="albums_empty_hint">Tap + to add your first album</string>
+    <string name="albums_load_failed">Failed to load albums: %1$s</string>
+    <string name="album_name_required">Album name is required</string>
+    <string name="password_too_short">Password must be at least 6 characters</string>
+    <string name="password_mismatch">Passwords do not match</string>
+    <string name="choose_album_photo">Choose photo</string>
+    <string name="album_cover_hint">Pick a cover image from your gallery</string>
+    <string name="cover_upload_failed">Could not upload image: %1$s</string>
+    <string name="admin_only">Only administrators can manage playlists.</string>
+    <string name="add_to_favorites">Add to favorites</string>
+    <string name="remove_from_favorites">Remove from favorites</string>
+    <string name="favorite_album">Favorite</string>
+    <string name="favorite_update_failed">Could not update favorites.</string>
+    <string name="favorites_users_only">This section is for regular users only.</string>
+</resources>
